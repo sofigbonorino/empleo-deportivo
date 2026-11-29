@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-11-29T00:27-03:00",
+  "actualizado": "2026-11-29T15:58-03:00",
   "fuentes": {
     "Computrabajo": {
       "ok": true,
-      "leidos": 308
+      "leidos": 304
     },
     "Bumeran": {
       "ok": true,
@@ -182,13 +182,13 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de España",
       "modalidad": "Remoto",
-      "fecha": "2026-11-06",
+      "fecha": "2026-11-08",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/editor-de-video-cinematografico-para-marca-de-moda-deportiva-premium",
       "exterior": true,
       "id": "4bf2ff33d185",
       "primera_vez": "2026-11-07",
-      "ultima_vez": "2026-11-27"
+      "ultima_vez": "2026-11-29"
     },
     {
       "titulo": "Desarrollo de Identidad Deportiva y Estrategia de Contenido",
