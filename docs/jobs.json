@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-11-30T00:55-03:00",
+  "actualizado": "2026-11-30T20:54-03:00",
   "fuentes": {
     "Computrabajo": {
       "ok": true,
-      "leidos": 302
+      "leidos": 310
     },
     "Bumeran": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "Workana": {
       "ok": true,
-      "leidos": 153
+      "leidos": 152
     },
     "Clarín": {
       "ok": true,
@@ -169,7 +169,7 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de España",
       "modalidad": "Remoto",
-      "fecha": "2026-11-09",
+      "fecha": "2026-11-02",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/busqueda-de-editores-de-video-para-contenido-de-deportes-acuaticos-y-surfskate",
       "exterior": true,
