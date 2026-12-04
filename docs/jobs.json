@@ -1,17 +1,17 @@
 {
-  "actualizado": "2026-12-03T10:04-03:00",
+  "actualizado": "2026-12-04T06:05-03:00",
   "fuentes": {
     "Computrabajo": {
       "ok": true,
-      "leidos": 306
+      "leidos": 305
     },
     "Bumeran": {
-      "ok": true,
-      "leidos": 5941
+      "ok": false,
+      "error": "403 Client Error: Forbidden for url: https://www.bumeran.com.ar/sitemap_avisos_bum.xml"
     },
     "ZonaJobs": {
-      "ok": true,
-      "leidos": 2374
+      "ok": false,
+      "error": "403 Client Error: Forbidden for url: https://www.zonajobs.com.ar/sitemap_avisos_zj.xml"
     },
     "Workana": {
       "ok": true,
@@ -36,6 +36,32 @@
   },
   "avisos": [
     {
+      "titulo": "Videógrafo o Filmmaker para cobertura audiovisual de semifinal de básquet",
+      "empresa": "",
+      "ubicacion": "Freelance · cliente de Argentina",
+      "modalidad": "Remoto",
+      "fecha": "2026-12-04",
+      "fuente": "Workana",
+      "link": "https://www.workana.com/job/videografo-o-filmmaker-para-cobertura-audiovisual-de-semifinal-de-basquet",
+      "exterior": false,
+      "id": "70b1cc37af19",
+      "primera_vez": "2026-12-04",
+      "ultima_vez": "2026-12-04"
+    },
+    {
+      "titulo": "Edicion de video de cumpleaños emotivo con fotos y tematica de futbol",
+      "empresa": "",
+      "ubicacion": "Freelance · cliente de Brasil",
+      "modalidad": "Remoto",
+      "fecha": "2026-12-03",
+      "fuente": "Workana",
+      "link": "https://www.workana.com/job/edicion-de-video-de-cumpleanos-emotivo-con-fotos-y-tematica-de-futbol",
+      "exterior": true,
+      "id": "a13c51fb038f",
+      "primera_vez": "2026-12-04",
+      "ultima_vez": "2026-12-04"
+    },
+    {
       "titulo": "Asistente de comunicacion y marketing sportclub",
       "empresa": "",
       "ubicacion": "",
@@ -58,7 +84,7 @@
       "exterior": false,
       "id": "9050d6732206",
       "primera_vez": "2026-12-02",
-      "ultima_vez": "2026-12-03"
+      "ultima_vez": "2026-12-04"
     },
     {
       "titulo": "Desarrollo de Página Web de Fútbol con Contenido Informativo",
@@ -78,13 +104,13 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de México",
       "modalidad": "Remoto",
-      "fecha": "2026-11-19",
+      "fecha": "2026-11-20",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/editor-de-videos-de-futbol-con-estilo-cinematografico-y-documental",
       "exterior": true,
       "id": "53ab960cf700",
       "primera_vez": "2026-11-23",
-      "ultima_vez": "2026-12-03"
+      "ultima_vez": "2026-12-04"
     },
     {
       "titulo": "Vendedora para local de padel ventas y redes sociales smash padel vdp",
@@ -103,39 +129,39 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de México",
       "modalidad": "Remoto",
-      "fecha": "2026-11-19",
+      "fecha": "2026-11-13",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/busqueda-de-expertos-en-marketing-y-edicion-de-video-para-tienda-de-camisetas-de-futbol",
       "exterior": true,
       "id": "db734069d4e0",
       "primera_vez": "2026-11-19",
-      "ultima_vez": "2026-12-03"
+      "ultima_vez": "2026-12-04"
     },
     {
       "titulo": "Freelance Viral Content & Social Media Strategist for Sports Marketing",
       "empresa": "",
       "ubicacion": "Freelance · cliente de España",
       "modalidad": "Remoto",
-      "fecha": "2026-11-12",
+      "fecha": "2026-11-13",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/freelance-viral-content-social-media-strategist-for-sports-marketing",
       "exterior": true,
       "id": "fec718612122",
       "primera_vez": "2026-11-18",
-      "ultima_vez": "2026-12-03"
+      "ultima_vez": "2026-12-04"
     },
     {
       "titulo": "Community Manager para Expansión en Instagram de Negocio de Suplementación Deportiva",
       "empresa": "",
       "ubicacion": "Freelance · cliente de Colombia",
       "modalidad": "Remoto",
-      "fecha": "2026-11-12",
+      "fecha": "2026-11-13",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/community-manager-para-expansion-en-instagram-de-negocio-de-suplementacion-deportiva",
       "exterior": true,
       "id": "60b3ca0cdc9d",
       "primera_vez": "2026-11-17",
-      "ultima_vez": "2026-12-03"
+      "ultima_vez": "2026-12-04"
     },
     {
       "titulo": "Editor de Vídeos Creativo para Contenido Motivacional de Marca Deportiva Qavo",
@@ -155,13 +181,13 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de Argentina",
       "modalidad": "Remoto",
-      "fecha": "2026-11-12",
+      "fecha": "2026-11-13",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/redaccion-y-gestion-de-contenido-especializado-en-nichos-de-cultura-musica-ciencia-o-deportes",
       "exterior": false,
       "id": "bf36d2a773de",
       "primera_vez": "2026-11-14",
-      "ultima_vez": "2026-12-03"
+      "ultima_vez": "2026-12-04"
     },
     {
       "titulo": "Servicio Profesional de Traducción Inglés-Español y Creación de Contenido Deportivo",
@@ -203,6 +229,19 @@
       "ultima_vez": "2026-12-02"
     },
     {
+      "titulo": "Desarrollo de Identidad Deportiva y Estrategia de Contenido",
+      "empresa": "",
+      "ubicacion": "Freelance · cliente de Estados Unidos",
+      "modalidad": "Remoto",
+      "fecha": "2026-11-06",
+      "fuente": "Workana",
+      "link": "https://www.workana.com/job/desarrollo-de-identidad-deportiva-y-estrategia-de-contenido",
+      "exterior": true,
+      "id": "afcaa3156f24",
+      "primera_vez": "2026-11-07",
+      "ultima_vez": "2026-12-04"
+    },
+    {
       "titulo": "Editor de Video Cinematográfico para Marca de Moda Deportiva Premium",
       "empresa": "",
       "ubicacion": "Freelance · cliente de España",
@@ -214,19 +253,6 @@
       "id": "4bf2ff33d185",
       "primera_vez": "2026-11-07",
       "ultima_vez": "2026-11-30"
-    },
-    {
-      "titulo": "Desarrollo de Identidad Deportiva y Estrategia de Contenido",
-      "empresa": "",
-      "ubicacion": "Freelance · cliente de Estados Unidos",
-      "modalidad": "Remoto",
-      "fecha": "2026-11-02",
-      "fuente": "Workana",
-      "link": "https://www.workana.com/job/desarrollo-de-identidad-deportiva-y-estrategia-de-contenido",
-      "exterior": true,
-      "id": "afcaa3156f24",
-      "primera_vez": "2026-11-07",
-      "ultima_vez": "2026-11-23"
     },
     {
       "titulo": "Guionista, Narrador y Editor de Contenido para Canal de Fútbol en Youtube",
@@ -350,13 +376,13 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de España",
       "modalidad": "Remoto",
-      "fecha": "2026-10-14",
+      "fecha": "2026-11-04",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/editor-de-video-para-anuncios-cortos-de-futbol-en-formato-vertical",
       "exterior": true,
       "id": "082133e61f7e",
       "primera_vez": "2026-10-19",
-      "ultima_vez": "2026-10-28"
+      "ultima_vez": "2026-12-04"
     },
     {
       "titulo": "Traducción Profesional de Francés a Español: Contenido de Psicología y Deportes",
@@ -376,13 +402,13 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de Colombia",
       "modalidad": "Remoto",
-      "fecha": "2026-11-03",
+      "fecha": "2026-11-04",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/community-manager-con-conocimientos-de-futbol-para-club-deportivo-en-cali",
       "exterior": true,
       "id": "e9b4016e52ea",
       "primera_vez": "2026-10-17",
-      "ultima_vez": "2026-12-03"
+      "ultima_vez": "2026-12-04"
     },
     {
       "titulo": "Sports Marketing Analyst (Fixed Term)",
@@ -415,13 +441,13 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de Argentina",
       "modalidad": "Remoto",
-      "fecha": "2026-11-03",
+      "fecha": "2026-11-04",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/buscamos-creador-de-contenido-generado-por-el-usuario-ugc-para-marca-de-suplementos-deportivos",
       "exterior": false,
       "id": "df420e6f6f64",
       "primera_vez": "2026-10-14",
-      "ultima_vez": "2026-12-03"
+      "ultima_vez": "2026-12-04"
     },
     {
       "titulo": "Coordinator, Sports Streaming Content (Fixed Term)",
@@ -435,19 +461,6 @@
       "id": "5f300b3c9828",
       "primera_vez": "2026-10-14",
       "ultima_vez": "2026-10-21"
-    },
-    {
-      "titulo": "Producción Creativa de Marketing Deportivo (temporal)",
-      "empresa": "Warner Bros. Discovery",
-      "ubicacion": "Buenos Aires, Defensa",
-      "modalidad": "Presencial",
-      "fecha": "2026-10-16",
-      "fuente": "Warner (TNT Sports)",
-      "link": "https://warnerbros.wd5.myworkdayjobs.com/global/job/Buenos-Aires-Defensa/Sport-marketing-creative-producer_R000109536-1",
-      "de_medio": true,
-      "id": "59eb3c95a48c",
-      "primera_vez": "2026-10-14",
-      "ultima_vez": "2026-10-19"
     },
     {
       "titulo": "Community Manager Empresa Deportiva Postear 3  Veces por Semana",
@@ -493,13 +506,13 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de México",
       "modalidad": "Remoto",
-      "fecha": "2026-11-03",
+      "fecha": "2026-11-04",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/editor-de-videos-360-para-contenido-de-viajes-en-moto-y-deportes",
       "exterior": true,
       "id": "da5a1be63a98",
       "primera_vez": "2026-10-10",
-      "ultima_vez": "2026-12-03"
+      "ultima_vez": "2026-12-04"
     },
     {
       "titulo": "Especialista en Contenido Digital y Gestión de Redes Sociales para Marca de Ropa Deportiva",
@@ -519,13 +532,13 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de Argentina",
       "modalidad": "Remoto",
-      "fecha": "2026-11-03",
+      "fecha": "2026-11-04",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/creador-a-de-contenido-ugc-y-reels-para-marca-de-suplementos-deportivos",
       "exterior": false,
       "id": "0efe92ae5152",
       "primera_vez": "2026-10-09",
-      "ultima_vez": "2026-12-03"
+      "ultima_vez": "2026-12-04"
     },
     {
       "titulo": "Community Manager y Campaña de Marketing en Instagram para Suplementos Deportivos",
@@ -584,13 +597,13 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de Estados Unidos",
       "modalidad": "Remoto",
-      "fecha": "2026-11-03",
+      "fecha": "2026-11-04",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/community-manager-y-creador-de-contenido-para-redes-sociales-de-negocio-deportivo",
       "exterior": true,
       "id": "5e820f11dca7",
       "primera_vez": "2026-10-07",
-      "ultima_vez": "2026-12-03"
+      "ultima_vez": "2026-12-04"
     },
     {
       "titulo": "Desarrollo de Estrategia de Contenido Digital para Marca Personal en Psicología Deportiva",
@@ -623,13 +636,13 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de Venezuela",
       "modalidad": "Remoto",
-      "fecha": "2026-11-03",
+      "fecha": "2026-11-04",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/editor-y-creador-de-videos-deportivos-de-tenis-para-redes-sociales",
       "exterior": true,
       "id": "b2c490df94ca",
       "primera_vez": "2026-10-06",
-      "ultima_vez": "2026-12-03"
+      "ultima_vez": "2026-12-04"
     },
     {
       "titulo": "Especialista en Marketing y Contenido Estratégico para Proyecto Digital Deportivo",
@@ -850,32 +863,6 @@
       "id": "3301940d0199",
       "primera_vez": "2026-10-02",
       "ultima_vez": "2026-10-21"
-    },
-    {
-      "titulo": "Creación de Contenido de Video Dinámico sobre Deportes y Fútbol",
-      "empresa": "",
-      "ubicacion": "Freelance · cliente de España",
-      "modalidad": "Remoto",
-      "fecha": "2026-09-19",
-      "fuente": "Workana",
-      "link": "https://www.workana.com/job/creacion-de-contenido-de-video-dinamico-sobre-deportes-y-futbol",
-      "exterior": true,
-      "id": "638e5e7d4956",
-      "primera_vez": "2026-10-02",
-      "ultima_vez": "2026-10-19"
-    },
-    {
-      "titulo": "Community Manager y Creador de Contenido para Redes Sociales de Tienda de Nutrición Deportiva",
-      "empresa": "",
-      "ubicacion": "Freelance · cliente de España",
-      "modalidad": "Remoto",
-      "fecha": "2026-09-19",
-      "fuente": "Workana",
-      "link": "https://www.workana.com/job/community-manager-y-creador-de-contenido-para-redes-sociales-de-tienda-de-nutricion-deportiva",
-      "exterior": true,
-      "id": "6388579eef04",
-      "primera_vez": "2026-10-02",
-      "ultima_vez": "2026-10-19"
     }
   ]
 }
