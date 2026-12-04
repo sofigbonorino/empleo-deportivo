@@ -1,17 +1,17 @@
 {
-  "actualizado": "2026-12-04T06:05-03:00",
+  "actualizado": "2026-12-04T16:34-03:00",
   "fuentes": {
     "Computrabajo": {
       "ok": true,
-      "leidos": 305
+      "leidos": 303
     },
     "Bumeran": {
-      "ok": false,
-      "error": "403 Client Error: Forbidden for url: https://www.bumeran.com.ar/sitemap_avisos_bum.xml"
+      "ok": true,
+      "leidos": 5918
     },
     "ZonaJobs": {
-      "ok": false,
-      "error": "403 Client Error: Forbidden for url: https://www.zonajobs.com.ar/sitemap_avisos_zj.xml"
+      "ok": true,
+      "leidos": 2395
     },
     "Workana": {
       "ok": true,
@@ -71,7 +71,7 @@
       "link": "https://www.bumeran.com.ar/empleos/asistente-de-comunicacion-y-marketing-sportclub-1118683122.html",
       "id": "9db4a0b3c5f7",
       "primera_vez": "2026-12-03",
-      "ultima_vez": "2026-12-03"
+      "ultima_vez": "2026-12-04"
     },
     {
       "titulo": "Editor Audiovisual para Video Promocional de Plataforma Deportiva Náutica",
@@ -122,7 +122,7 @@
       "link": "https://www.bumeran.com.ar/empleos/vendedora-para-local-de-padel-ventas-y-redes-sociales-smash-padel-vdp-1118671841.html",
       "id": "4f160173a6c9",
       "primera_vez": "2026-11-21",
-      "ultima_vez": "2026-12-03"
+      "ultima_vez": "2026-12-04"
     },
     {
       "titulo": "Búsqueda de Expertos en Marketing y Edición de Video para Tienda de Camisetas de Fútbol",
@@ -246,13 +246,13 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de España",
       "modalidad": "Remoto",
-      "fecha": "2026-11-02",
+      "fecha": "2026-11-06",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/editor-de-video-cinematografico-para-marca-de-moda-deportiva-premium",
       "exterior": true,
       "id": "4bf2ff33d185",
       "primera_vez": "2026-11-07",
-      "ultima_vez": "2026-11-30"
+      "ultima_vez": "2026-12-04"
     },
     {
       "titulo": "Guionista, Narrador y Editor de Contenido para Canal de Fútbol en Youtube",
@@ -324,13 +324,13 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de México",
       "modalidad": "Remoto",
-      "fecha": "2026-10-26",
+      "fecha": "2026-11-04",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/gestion-de-redes-sociales-para-contenido-de-futbol",
       "exterior": true,
       "id": "93ad2da9b7e0",
       "primera_vez": "2026-10-21",
-      "ultima_vez": "2026-11-25"
+      "ultima_vez": "2026-12-04"
     },
     {
       "titulo": "Designer Post Production SPORTS (Temporal)",
@@ -480,13 +480,13 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de España",
       "modalidad": "Remoto",
-      "fecha": "2026-10-13",
+      "fecha": "2026-11-04",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/editor-de-video-para-youtube-especializado-en-padel",
       "exterior": true,
       "id": "5e73ab537d8c",
       "primera_vez": "2026-10-13",
-      "ultima_vez": "2026-10-27"
+      "ultima_vez": "2026-12-04"
     },
     {
       "titulo": "🎮 Editor/a de Tiktok y Reels para videojuego de fútbol chileno",
