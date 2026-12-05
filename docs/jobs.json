@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-05T01:02-03:00",
+  "actualizado": "2026-12-05T16:02-03:00",
   "fuentes": {
     "Computrabajo": {
       "ok": true,
-      "leidos": 302
+      "leidos": 298
     },
     "Bumeran": {
       "ok": true,
@@ -26,8 +26,8 @@
       "leidos": 11
     },
     "Warner (TNT Sports)": {
-      "ok": true,
-      "leidos": 2
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs"
     },
     "Disney (ESPN)": {
       "ok": true,
@@ -91,7 +91,7 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de Argentina",
       "modalidad": "Remoto",
-      "fecha": "2026-12-02",
+      "fecha": "2026-12-01",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/editor-audiovisual-para-video-promocional-de-plataforma-deportiva-nautica",
       "exterior": false,
