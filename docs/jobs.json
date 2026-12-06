@@ -1,17 +1,17 @@
 {
-  "actualizado": "2026-12-06T00:40-03:00",
+  "actualizado": "2026-12-06T16:01-03:00",
   "fuentes": {
     "Computrabajo": {
       "ok": true,
       "leidos": 297
     },
     "Bumeran": {
-      "ok": false,
-      "error": "403 Client Error: Forbidden for url: https://www.bumeran.com.ar/sitemap_avisos_bum.xml"
+      "ok": true,
+      "leidos": 5817
     },
     "ZonaJobs": {
-      "ok": false,
-      "error": "403 Client Error: Forbidden for url: https://www.zonajobs.com.ar/sitemap_avisos_zj.xml"
+      "ok": true,
+      "leidos": 2377
     },
     "Workana": {
       "ok": true,
@@ -84,14 +84,14 @@
       "link": "https://www.bumeran.com.ar/empleos/asistente-de-comunicacion-y-marketing-sportclub-1118683122.html",
       "id": "9db4a0b3c5f7",
       "primera_vez": "2026-12-03",
-      "ultima_vez": "2026-12-05"
+      "ultima_vez": "2026-12-06"
     },
     {
       "titulo": "Editor Audiovisual para Video Promocional de Plataforma Deportiva Náutica",
       "empresa": "",
       "ubicacion": "Freelance · cliente de Argentina",
       "modalidad": "Remoto",
-      "fecha": "2026-12-02",
+      "fecha": "2026-12-01",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/editor-audiovisual-para-video-promocional-de-plataforma-deportiva-nautica",
       "exterior": false,
@@ -135,7 +135,7 @@
       "link": "https://www.bumeran.com.ar/empleos/vendedora-para-local-de-padel-ventas-y-redes-sociales-smash-padel-vdp-1118671841.html",
       "id": "4f160173a6c9",
       "primera_vez": "2026-11-21",
-      "ultima_vez": "2026-12-05"
+      "ultima_vez": "2026-12-06"
     },
     {
       "titulo": "Búsqueda de Expertos en Marketing y Edición de Video para Tienda de Camisetas de Fútbol",
