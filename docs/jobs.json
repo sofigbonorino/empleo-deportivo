@@ -1,17 +1,17 @@
 {
-  "actualizado": "2026-12-07T00:58-03:00",
+  "actualizado": "2026-12-07T21:17-03:00",
   "fuentes": {
     "Computrabajo": {
       "ok": true,
-      "leidos": 296
+      "leidos": 303
     },
     "Bumeran": {
       "ok": true,
-      "leidos": 5698
+      "leidos": 5659
     },
     "ZonaJobs": {
       "ok": true,
-      "leidos": 2334
+      "leidos": 2305
     },
     "Workana": {
       "ok": true,
@@ -26,8 +26,8 @@
       "leidos": 11
     },
     "Warner (TNT Sports)": {
-      "ok": true,
-      "leidos": 2
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs"
     },
     "Disney (ESPN)": {
       "ok": true,
@@ -40,13 +40,13 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de México",
       "modalidad": "Remoto",
-      "fecha": "2026-12-05",
+      "fecha": "2026-12-07",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/busco-community-manager-con-alma-deportiva-y-mente-estrategica",
       "exterior": true,
       "id": "6e96b515e66c",
       "primera_vez": "2026-12-05",
-      "ultima_vez": "2026-12-05"
+      "ultima_vez": "2026-12-07"
     },
     {
       "titulo": "Videógrafo o Filmmaker para cobertura audiovisual de semifinal de básquet",
@@ -66,7 +66,7 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de Brasil",
       "modalidad": "Remoto",
-      "fecha": "2026-12-04",
+      "fecha": "2026-12-03",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/edicion-de-video-de-cumpleanos-emotivo-con-fotos-y-tematica-de-futbol",
       "exterior": true,
@@ -91,7 +91,7 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de Argentina",
       "modalidad": "Remoto",
-      "fecha": "2026-12-02",
+      "fecha": "2026-12-01",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/editor-audiovisual-para-video-promocional-de-plataforma-deportiva-nautica",
       "exterior": false,
@@ -117,7 +117,7 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de México",
       "modalidad": "Remoto",
-      "fecha": "2026-11-23",
+      "fecha": "2026-11-16",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/editor-de-videos-de-futbol-con-estilo-cinematografico-y-documental",
       "exterior": true,
@@ -246,26 +246,26 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de España",
       "modalidad": "Remoto",
-      "fecha": "2026-11-08",
+      "fecha": "2026-11-07",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/editor-de-video-cinematografico-para-marca-de-moda-deportiva-premium",
       "exterior": true,
       "id": "4bf2ff33d185",
       "primera_vez": "2026-11-07",
-      "ultima_vez": "2026-12-06"
+      "ultima_vez": "2026-12-07"
     },
     {
       "titulo": "Desarrollo de Identidad Deportiva y Estrategia de Contenido",
       "empresa": "",
       "ubicacion": "Freelance · cliente de Estados Unidos",
       "modalidad": "Remoto",
-      "fecha": "2026-11-06",
+      "fecha": "2026-11-07",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/desarrollo-de-identidad-deportiva-y-estrategia-de-contenido",
       "exterior": true,
       "id": "afcaa3156f24",
       "primera_vez": "2026-11-07",
-      "ultima_vez": "2026-12-06"
+      "ultima_vez": "2026-12-07"
     },
     {
       "titulo": "Guionista, Narrador y Editor de Contenido para Canal de Fútbol en Youtube",
@@ -428,13 +428,13 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de Argentina",
       "modalidad": "Remoto",
-      "fecha": "2026-11-05",
+      "fecha": "2026-11-07",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/buscamos-creador-de-contenido-generado-por-el-usuario-ugc-para-marca-de-suplementos-deportivos",
       "exterior": false,
       "id": "df420e6f6f64",
       "primera_vez": "2026-10-14",
-      "ultima_vez": "2026-12-05"
+      "ultima_vez": "2026-12-07"
     },
     {
       "titulo": "Community Manager Empresa Deportiva Postear 3  Veces por Semana",
