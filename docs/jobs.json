@@ -1,17 +1,17 @@
 {
-  "actualizado": "2026-12-09T04:26-03:00",
+  "actualizado": "2026-12-09T22:15-03:00",
   "fuentes": {
     "Computrabajo": {
       "ok": true,
-      "leidos": 300
+      "leidos": 304
     },
     "Bumeran": {
       "ok": true,
-      "leidos": 5661
+      "leidos": 5759
     },
     "ZonaJobs": {
-      "ok": true,
-      "leidos": 2311
+      "ok": false,
+      "error": "503 Server Error: Service Unavailable for url: https://www.zonajobs.com.ar/sitemap_avisos_zj.xml"
     },
     "Workana": {
       "ok": true,
@@ -66,7 +66,7 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de Brasil",
       "modalidad": "Remoto",
-      "fecha": "2026-12-04",
+      "fecha": "2026-12-03",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/edicion-de-video-de-cumpleanos-emotivo-con-fotos-y-tematica-de-futbol",
       "exterior": true,
@@ -213,7 +213,7 @@
       "exterior": true,
       "id": "39e259f66f37",
       "primera_vez": "2026-11-10",
-      "ultima_vez": "2026-11-30"
+      "ultima_vez": "2026-12-09"
     },
     {
       "titulo": "Experto en Edición de Reels Publicitarios para Plataforma Deportiva",
@@ -226,7 +226,7 @@
       "exterior": true,
       "id": "48b309ff7bda",
       "primera_vez": "2026-11-09",
-      "ultima_vez": "2026-12-07"
+      "ultima_vez": "2026-12-09"
     },
     {
       "titulo": "Búsqueda de Editores de Video para Contenido de Deportes Acuáticos y Surfskate",
