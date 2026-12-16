@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-16T01:55-03:00",
+  "actualizado": "2026-12-16T17:08-03:00",
   "fuentes": {
     "Computrabajo": {
       "ok": true,
-      "leidos": 296
+      "leidos": 302
     },
     "Bumeran": {
       "ok": true,
@@ -35,6 +35,19 @@
     }
   },
   "avisos": [
+    {
+      "titulo": "Editor de vídeo a tiempo completo para videopodcast deportivo",
+      "empresa": "",
+      "ubicacion": "Freelance · cliente de Colombia",
+      "modalidad": "Remoto",
+      "fecha": "2026-12-16",
+      "fuente": "Workana",
+      "link": "https://www.workana.com/job/editor-de-video-a-tiempo-completo-para-videopodcast-deportivo",
+      "exterior": true,
+      "id": "52142cbb198b",
+      "primera_vez": "2026-12-16",
+      "ultima_vez": "2026-12-16"
+    },
     {
       "titulo": "Editor profesional de Vídeo para Entrevistas a Exdeportistas: Youtube e Instagram",
       "empresa": "",
@@ -104,7 +117,7 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de Argentina",
       "modalidad": "Remoto",
-      "fecha": "2026-12-02",
+      "fecha": "2026-11-25",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/editor-audiovisual-para-video-promocional-de-plataforma-deportiva-nautica",
       "exterior": false,
@@ -181,13 +194,13 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de Colombia",
       "modalidad": "Remoto",
-      "fecha": "2026-11-13",
+      "fecha": "2026-11-16",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/community-manager-para-expansion-en-instagram-de-negocio-de-suplementacion-deportiva",
       "exterior": true,
       "id": "60b3ca0cdc9d",
       "primera_vez": "2026-11-17",
-      "ultima_vez": "2026-12-04"
+      "ultima_vez": "2026-12-16"
     },
     {
       "titulo": "Editor de Vídeos Creativo para Contenido Motivacional de Marca Deportiva Qavo",
