@@ -1,17 +1,17 @@
 {
-  "actualizado": "2026-12-17T14:02-03:00",
+  "actualizado": "2026-12-17T22:55-03:00",
   "fuentes": {
     "Computrabajo": {
       "ok": true,
-      "leidos": 309
+      "leidos": 308
     },
     "Bumeran": {
       "ok": true,
-      "leidos": 5803
+      "leidos": 5758
     },
     "ZonaJobs": {
       "ok": true,
-      "leidos": 2450
+      "leidos": 2445
     },
     "Workana": {
       "ok": true,
@@ -66,26 +66,26 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de México",
       "modalidad": "Remoto",
-      "fecha": "2026-12-16",
+      "fecha": "2026-12-17",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/busco-community-manager-con-alma-deportiva-y-mente-estrategica",
       "exterior": true,
       "id": "6e96b515e66c",
       "primera_vez": "2026-12-05",
-      "ultima_vez": "2026-12-16"
+      "ultima_vez": "2026-12-17"
     },
     {
       "titulo": "Videógrafo o Filmmaker para cobertura audiovisual de semifinal de básquet",
       "empresa": "",
       "ubicacion": "Freelance · cliente de Argentina",
       "modalidad": "Remoto",
-      "fecha": "2026-12-04",
+      "fecha": "2026-12-03",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/videografo-o-filmmaker-para-cobertura-audiovisual-de-semifinal-de-basquet",
       "exterior": false,
       "id": "70b1cc37af19",
       "primera_vez": "2026-12-04",
-      "ultima_vez": "2026-12-05"
+      "ultima_vez": "2026-12-17"
     },
     {
       "titulo": "Edicion de video de cumpleaños emotivo con fotos y tematica de futbol",
