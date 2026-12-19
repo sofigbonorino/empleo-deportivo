@@ -1,17 +1,17 @@
 {
-  "actualizado": "2026-12-18T17:55-03:00",
+  "actualizado": "2026-12-18T22:52-03:00",
   "fuentes": {
     "Computrabajo": {
       "ok": true,
-      "leidos": 305
+      "leidos": 303
     },
     "Bumeran": {
       "ok": true,
-      "leidos": 5758
+      "leidos": 5757
     },
     "ZonaJobs": {
       "ok": true,
-      "leidos": 2445
+      "leidos": 2421
     },
     "Workana": {
       "ok": true,
@@ -92,7 +92,7 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de Brasil",
       "modalidad": "Remoto",
-      "fecha": "2026-12-04",
+      "fecha": "2026-11-27",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/edicion-de-video-de-cumpleanos-emotivo-con-fotos-y-tematica-de-futbol",
       "exterior": true,
