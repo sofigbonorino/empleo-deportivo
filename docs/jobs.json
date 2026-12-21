@@ -1,17 +1,17 @@
 {
-  "actualizado": "2026-12-20T17:26-03:00",
+  "actualizado": "2026-12-20T22:47-03:00",
   "fuentes": {
     "Computrabajo": {
       "ok": true,
-      "leidos": 275
+      "leidos": 273
     },
     "Bumeran": {
       "ok": true,
-      "leidos": 5686
+      "leidos": 5590
     },
     "ZonaJobs": {
       "ok": true,
-      "leidos": 2370
+      "leidos": 2323
     },
     "Workana": {
       "ok": true,
@@ -26,8 +26,8 @@
       "leidos": 10
     },
     "Warner (TNT Sports)": {
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs"
+      "ok": true,
+      "leidos": 1
     },
     "Disney (ESPN)": {
       "ok": true,
