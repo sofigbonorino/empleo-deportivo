@@ -1,17 +1,17 @@
 {
-  "actualizado": "2026-12-23T00:03-03:00",
+  "actualizado": "2026-12-23T14:42-03:00",
   "fuentes": {
     "Computrabajo": {
       "ok": true,
-      "leidos": 282
+      "leidos": 279
     },
     "Bumeran": {
-      "ok": true,
-      "leidos": 5675
+      "ok": false,
+      "error": "403 Client Error: Forbidden for url: https://www.bumeran.com.ar/sitemap_avisos_bum.xml"
     },
     "ZonaJobs": {
-      "ok": true,
-      "leidos": 2376
+      "ok": false,
+      "error": "403 Client Error: Forbidden for url: https://www.zonajobs.com.ar/sitemap_avisos_zj.xml"
     },
     "Workana": {
       "ok": true,
@@ -66,7 +66,7 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de Colombia",
       "modalidad": "Remoto",
-      "fecha": "2026-12-17",
+      "fecha": "2026-12-16",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/editor-de-video-a-tiempo-completo-para-videopodcast-deportivo",
       "exterior": true,
