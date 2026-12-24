@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-23T23:59-03:00",
+  "actualizado": "2026-12-24T14:30-03:00",
   "fuentes": {
     "Computrabajo": {
       "ok": true,
-      "leidos": 279
+      "leidos": 278
     },
     "Bumeran": {
       "ok": true,
@@ -40,39 +40,39 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de España",
       "modalidad": "Remoto",
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/redactor-a-de-noticias-deportivas-con-apoyo-de-ia",
       "exterior": true,
       "id": "8d30a41d55f8",
       "primera_vez": "2026-12-23",
-      "ultima_vez": "2026-12-23"
+      "ultima_vez": "2026-12-24"
     },
     {
       "titulo": "Editor de Video para Canal de Fútbol en Youtube (Contenido Diario)",
       "empresa": "",
       "ubicacion": "Freelance · cliente de México",
       "modalidad": "Remoto",
-      "fecha": "2026-11-23",
+      "fecha": "2026-11-24",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/editor-de-video-para-canal-de-futbol-en-youtube-contenido-diario",
       "exterior": true,
       "id": "40ba7d54a1ef",
       "primera_vez": "2026-12-23",
-      "ultima_vez": "2026-12-23"
+      "ultima_vez": "2026-12-24"
     },
     {
       "titulo": "Editor de vídeo a tiempo completo para videopodcast deportivo",
       "empresa": "",
       "ubicacion": "Freelance · cliente de Colombia",
       "modalidad": "Remoto",
-      "fecha": "2026-12-16",
+      "fecha": "2026-12-10",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/editor-de-video-a-tiempo-completo-para-videopodcast-deportivo",
       "exterior": true,
       "id": "52142cbb198b",
       "primera_vez": "2026-12-16",
-      "ultima_vez": "2026-12-23"
+      "ultima_vez": "2026-12-24"
     },
     {
       "titulo": "Editor profesional de Vídeo para Entrevistas a Exdeportistas: Youtube e Instagram",
@@ -101,6 +101,19 @@
       "ultima_vez": "2026-12-18"
     },
     {
+      "titulo": "Edicion de video de cumpleaños emotivo con fotos y tematica de futbol",
+      "empresa": "",
+      "ubicacion": "Freelance · cliente de Brasil",
+      "modalidad": "Remoto",
+      "fecha": "2026-12-03",
+      "fuente": "Workana",
+      "link": "https://www.workana.com/job/edicion-de-video-de-cumpleanos-emotivo-con-fotos-y-tematica-de-futbol",
+      "exterior": true,
+      "id": "a13c51fb038f",
+      "primera_vez": "2026-12-04",
+      "ultima_vez": "2026-12-24"
+    },
+    {
       "titulo": "Videógrafo o Filmmaker para cobertura audiovisual de semifinal de básquet",
       "empresa": "",
       "ubicacion": "Freelance · cliente de Argentina",
@@ -110,19 +123,6 @@
       "link": "https://www.workana.com/job/videografo-o-filmmaker-para-cobertura-audiovisual-de-semifinal-de-basquet",
       "exterior": false,
       "id": "70b1cc37af19",
-      "primera_vez": "2026-12-04",
-      "ultima_vez": "2026-12-23"
-    },
-    {
-      "titulo": "Edicion de video de cumpleaños emotivo con fotos y tematica de futbol",
-      "empresa": "",
-      "ubicacion": "Freelance · cliente de Brasil",
-      "modalidad": "Remoto",
-      "fecha": "2026-12-02",
-      "fuente": "Workana",
-      "link": "https://www.workana.com/job/edicion-de-video-de-cumpleanos-emotivo-con-fotos-y-tematica-de-futbol",
-      "exterior": true,
-      "id": "a13c51fb038f",
       "primera_vez": "2026-12-04",
       "ultima_vez": "2026-12-23"
     },
@@ -259,13 +259,13 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de Estados Unidos",
       "modalidad": "Remoto",
-      "fecha": "2026-11-16",
+      "fecha": "2026-11-24",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/servicio-profesional-de-traduccion-ingles-espanol-y-creacion-de-contenido-deportivo",
       "exterior": true,
       "id": "39e259f66f37",
       "primera_vez": "2026-11-10",
-      "ultima_vez": "2026-12-16"
+      "ultima_vez": "2026-12-24"
     },
     {
       "titulo": "Experto en Edición de Reels Publicitarios para Plataforma Deportiva",
@@ -298,13 +298,13 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de Estados Unidos",
       "modalidad": "Remoto",
-      "fecha": "2026-11-23",
+      "fecha": "2026-11-24",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/desarrollo-de-identidad-deportiva-y-estrategia-de-contenido",
       "exterior": true,
       "id": "afcaa3156f24",
       "primera_vez": "2026-11-07",
-      "ultima_vez": "2026-12-23"
+      "ultima_vez": "2026-12-24"
     },
     {
       "titulo": "Editor de Video Cinematográfico para Marca de Moda Deportiva Premium",
@@ -337,13 +337,13 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de Uruguay",
       "modalidad": "Remoto",
-      "fecha": "2026-11-23",
+      "fecha": "2026-11-24",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/editor-audiovisual-creativo-para-canal-de-youtube-de-documentales-de-futbol",
       "exterior": true,
       "id": "568bba1b0936",
       "primera_vez": "2026-10-29",
-      "ultima_vez": "2026-12-23"
+      "ultima_vez": "2026-12-24"
     },
     {
       "titulo": "Especialista en Contenido de Fútbol para Redes Sociales Verificadas (Instagram, Tiktok, X)",
@@ -411,19 +411,6 @@
       "ultima_vez": "2026-12-18"
     },
     {
-      "titulo": "Traducción Profesional de Francés a Español: Contenido de Psicología y Deportes",
-      "empresa": "",
-      "ubicacion": "Freelance · cliente de México",
-      "modalidad": "Remoto",
-      "fecha": "2026-10-09",
-      "fuente": "Workana",
-      "link": "https://www.workana.com/job/traduccion-profesional-de-frances-a-espanol-contenido-de-psicologia-y-deportes",
-      "exterior": true,
-      "id": "994999590460",
-      "primera_vez": "2026-10-18",
-      "ultima_vez": "2026-11-08"
-    },
-    {
       "titulo": "Community Manager con Conocimientos de Fútbol para Club Deportivo en Cali",
       "empresa": "",
       "ubicacion": "Freelance · cliente de Colombia",
@@ -454,13 +441,13 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de México",
       "modalidad": "Remoto",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/community-manager-empresa-deportiva-postear-3-veces-por-semana",
       "exterior": true,
       "id": "c5084a8c75b9",
       "primera_vez": "2026-10-13",
-      "ultima_vez": "2026-12-23"
+      "ultima_vez": "2026-12-24"
     },
     {
       "titulo": "Editor de Video para Youtube Especializado en Padel",
@@ -610,13 +597,13 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de México",
       "modalidad": "Remoto",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/busco-community-manager-para-empresa-deportiva",
       "exterior": true,
       "id": "34f3371be3fa",
       "primera_vez": "2026-10-02",
-      "ultima_vez": "2026-12-23"
+      "ultima_vez": "2026-12-24"
     },
     {
       "titulo": "Editor de Imágenes y Creador de Contenido Deportivo para Redes Sociales",
@@ -643,19 +630,6 @@
       "id": "4f6ab376401b",
       "primera_vez": "2026-10-02",
       "ultima_vez": "2026-11-25"
-    },
-    {
-      "titulo": "Content Creator Audiovisual y Social Media para Club Deportivo en Madrid",
-      "empresa": "",
-      "ubicacion": "Freelance · cliente de España",
-      "modalidad": "Remoto",
-      "fecha": "2026-10-09",
-      "fuente": "Workana",
-      "link": "https://www.workana.com/job/content-creator-audiovisual-y-social-media-para-club-deportivo-en-madrid",
-      "exterior": true,
-      "id": "edead1032d13",
-      "primera_vez": "2026-10-02",
-      "ultima_vez": "2026-11-08"
     }
   ]
 }
