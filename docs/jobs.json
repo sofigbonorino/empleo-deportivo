@@ -1,21 +1,21 @@
 {
-  "actualizado": "2026-12-24T14:30-03:00",
+  "actualizado": "2026-12-24T23:52-03:00",
   "fuentes": {
     "Computrabajo": {
       "ok": true,
-      "leidos": 278
+      "leidos": 276
     },
     "Bumeran": {
       "ok": true,
-      "leidos": 5736
+      "leidos": 5628
     },
     "ZonaJobs": {
       "ok": true,
-      "leidos": 2418
+      "leidos": 2368
     },
     "Workana": {
       "ok": true,
-      "leidos": 156
+      "leidos": 157
     },
     "Clarín": {
       "ok": true,
@@ -26,8 +26,8 @@
       "leidos": 10
     },
     "Warner (TNT Sports)": {
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs"
+      "ok": true,
+      "leidos": 3
     },
     "Disney (ESPN)": {
       "ok": true,
@@ -40,7 +40,7 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de España",
       "modalidad": "Remoto",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-22",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/redactor-a-de-noticias-deportivas-con-apoyo-de-ia",
       "exterior": true,
