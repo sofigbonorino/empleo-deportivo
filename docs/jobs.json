@@ -1,17 +1,17 @@
 {
-  "actualizado": "2026-12-25T14:28-03:00",
+  "actualizado": "2026-12-25T23:44-03:00",
   "fuentes": {
     "Computrabajo": {
       "ok": true,
-      "leidos": 274
+      "leidos": 272
     },
     "Bumeran": {
       "ok": true,
-      "leidos": 5628
+      "leidos": 5525
     },
     "ZonaJobs": {
       "ok": true,
-      "leidos": 2368
+      "leidos": 2320
     },
     "Workana": {
       "ok": true,
@@ -36,11 +36,24 @@
   },
   "avisos": [
     {
+      "titulo": "Diseño de identidad visual, contenido para redes y merchandising deportivo",
+      "empresa": "",
+      "ubicacion": "Freelance · cliente de Venezuela",
+      "modalidad": "Remoto",
+      "fecha": "2026-12-25",
+      "fuente": "Workana",
+      "link": "https://www.workana.com/job/diseno-de-identidad-visual-contenido-para-redes-y-merchandising-deportivo",
+      "exterior": true,
+      "id": "f36780bc1871",
+      "primera_vez": "2026-12-25",
+      "ultima_vez": "2026-12-25"
+    },
+    {
       "titulo": "Redactor/a de noticias deportivas con apoyo de Ia",
       "empresa": "",
       "ubicacion": "Freelance · cliente de España",
       "modalidad": "Remoto",
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-22",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/redactor-a-de-noticias-deportivas-con-apoyo-de-ia",
       "exterior": true,
@@ -101,19 +114,6 @@
       "ultima_vez": "2026-12-18"
     },
     {
-      "titulo": "Edicion de video de cumpleaños emotivo con fotos y tematica de futbol",
-      "empresa": "",
-      "ubicacion": "Freelance · cliente de Brasil",
-      "modalidad": "Remoto",
-      "fecha": "2026-12-04",
-      "fuente": "Workana",
-      "link": "https://www.workana.com/job/edicion-de-video-de-cumpleanos-emotivo-con-fotos-y-tematica-de-futbol",
-      "exterior": true,
-      "id": "a13c51fb038f",
-      "primera_vez": "2026-12-04",
-      "ultima_vez": "2026-12-25"
-    },
-    {
       "titulo": "Videógrafo o Filmmaker para cobertura audiovisual de semifinal de básquet",
       "empresa": "",
       "ubicacion": "Freelance · cliente de Argentina",
@@ -125,6 +125,19 @@
       "id": "70b1cc37af19",
       "primera_vez": "2026-12-04",
       "ultima_vez": "2026-12-23"
+    },
+    {
+      "titulo": "Edicion de video de cumpleaños emotivo con fotos y tematica de futbol",
+      "empresa": "",
+      "ubicacion": "Freelance · cliente de Brasil",
+      "modalidad": "Remoto",
+      "fecha": "2026-11-27",
+      "fuente": "Workana",
+      "link": "https://www.workana.com/job/edicion-de-video-de-cumpleanos-emotivo-con-fotos-y-tematica-de-futbol",
+      "exterior": true,
+      "id": "a13c51fb038f",
+      "primera_vez": "2026-12-04",
+      "ultima_vez": "2026-12-25"
     },
     {
       "titulo": "Asistente de comunicacion y marketing sportclub",
@@ -311,13 +324,13 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de España",
       "modalidad": "Remoto",
-      "fecha": "2026-11-09",
+      "fecha": "2026-11-25",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/editor-de-video-cinematografico-para-marca-de-moda-deportiva-premium",
       "exterior": true,
       "id": "4bf2ff33d185",
       "primera_vez": "2026-11-07",
-      "ultima_vez": "2026-12-09"
+      "ultima_vez": "2026-12-25"
     },
     {
       "titulo": "Guionista, Narrador y Editor de Contenido para Canal de Fútbol en Youtube",
