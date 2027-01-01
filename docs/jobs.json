@@ -1,9 +1,9 @@
 {
-  "actualizado": "2027-01-01T00:29-03:00",
+  "actualizado": "2027-01-01T15:41-03:00",
   "fuentes": {
     "Computrabajo": {
       "ok": true,
-      "leidos": 291
+      "leidos": 288
     },
     "Bumeran": {
       "ok": true,
@@ -40,7 +40,7 @@
       "empresa": "",
       "ubicacion": "Freelance · cliente de España",
       "modalidad": "Remoto",
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-26",
       "fuente": "Workana",
       "link": "https://www.workana.com/job/filmmaker-y-editor-de-video-deportivo-con-nociones-de-marketing",
       "exterior": true,
